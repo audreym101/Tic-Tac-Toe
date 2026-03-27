@@ -1,0 +1,6 @@
+﻿<Solution>
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="TicTacToe.GameLogic.csproj" />
+  <Project Path="TicTacToe.Tests.csproj" />
+  <Project Path="TicTacToe.AI.csproj" />
+</Solution>
